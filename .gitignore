@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.sqlite3
+
+# Django
+/backend/media/
+/backend/staticfiles/
+
+# Secrets
+.env
+.env.local
+
+# Node / Vite
+node_modules/
+/frontend/dist/
+
+# Editors and OS
+.vscode/
+Thumbs.db
+.DS_Store
