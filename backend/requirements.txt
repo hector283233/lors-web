@@ -1,0 +1,10 @@
+Django>=5.2,<5.3
+djangorestframework>=3.16
+django-filter>=25.1
+django-cors-headers>=4.7
+drf-spectacular>=0.28
+django-unfold>=0.110
+django-modeltranslation>=0.19.16
+django-environ>=0.12
+Pillow>=11.0
+psycopg[binary]>=3.2
