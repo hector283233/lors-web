@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Baş sahypa",
+    "products": "Önümler",
+    "branding": "Brendleme",
+    "about": "Biz barada",
+    "contact": "Habarlaşmak",
+    "quote": "Baha soramak",
+    "openMenu": "Menýuny açmak",
+    "closeMenu": "Menýuny ýapmak",
+    "language": "Dil"
+  },
+  "common": {
+    "loading": "Ýüklenýär…",
+    "error": "Maglumatlary ýükläp bolmady. Gaýtadan synanyşň.",
+    "retry": "Gaýtadan synanyşmak",
+    "allProducts": "Ähli önümler",
+    "viewDetails": "Jikme-jik"
+  },
+  "temp": {
+    "cooler": "Sowadyjy",
+    "freezer": "Doňduryjy"
+  },
+  "hero": {
+    "eyebrow": "Söwda sowadyş enjamlaryny öndüriji",
+    "title": "Harytlary sowuk we göz öňünde saklaýan sowadyjy witrinalar.",
+    "text": "LORS supermarketler, dükanlar we içgi öndürijiler üçin aýna gapyly sowadyjylary, açyk sowadyjy tekjeleri we doňduryjy witrinalary öndürýär.",
+    "ctaProducts": "Önümleri görmek",
+    "ctaQuote": "Baha soramak",
+    "range": "Sowadyjylar +2 … +10 °C · Doňduryjylar −18 … −24 °C",
+    "imageAlt": "LORS sowadyjy we doňduryjy witrinalary"
+  },
+  "lines": {
+    "title": "Önüm görnüşleri",
+    "browse": "Katalogy açmak",
+    "models_one": "{{count}} model",
+    "models_other": "{{count}} model"
+  },
+  "featured": {
+    "eyebrow": "Meşhur önümler",
+    "title": "Iň köp soralýan modellerimiz"
+  },
+  "sectors": {
+    "eyebrow": "Kimler üçin işleýäris",
+    "title": "Islendik söwda nokady üçin enjamlar",
+    "items": [
+      { "title": "Supermarketler", "text": "Tutuş dükan üçin açyk sowadyjylar, ada doňduryjylary we gapyly sowadyjylar." },
+      { "title": "Dükanlar", "text": "Kiçi söwda zallary üçin ykjam sowadyjylar we sandyk doňduryjylar." },
+      { "title": "Içgi we süýt önümleri öndürijiler", "text": "Söwda hyzmatdaşlaryňyzda goýmak üçin brendlenen enjamlar." },
+      { "title": "Kafeler we restoranlar", "text": "Içgiler, süýjüler we taýýar naharlar üçin stol üsti witrinalar." }
+    ]
+  },
+  "branding": {
+    "eyebrow": "Brendleme",
+    "title": "Her enjamda siziň brendiňiz.",
+    "text": "Içgi, süýt önümleri we doňdurma öndürijiler LORS enjamlaryny öz reňklerinde sargyt edýärler.",
+    "items": [
+      "Logotipiňiz bilen ýyşykly ýokarky panel",
+      "Islendik RAL reňkindäki korpus",
+      "Gapy, gapdal we aşaky stikerler",
+      "Iň az sargyt: [X] sany"
+    ],
+    "cta": "Brendlenen sargydy ara alyp maslahatlaşmak",
+    "imageAlt": "Brendlenen LORS sowadyjysy"
+  },
+  "why": {
+    "eyebrow": "Näme üçin LORS",
+    "title": "Yssy söwda zallary we uzyn iş güni üçin",
+    "items": [
+      { "title": "Ýokary temperaturada işleýär", "text": "Enjamlar [+30 °C / 55% çyglylyk] çenli otaglarda temperaturany saklaýar." },
+      { "title": "Az çykdajy", "text": "Tygşytly kompressorlar, LED ýyşyklandyryş we berk gapylar elektrik çykdajysyny azaldýar." },
+      { "title": "Bütin gün arassa aýna", "text": "Ýylylykly iki we üç gatly aýnalar dumanlamaýar." },
+      { "title": "Hyzmat we ätiýaçlyk şaýlar", "text": "[Şäher] şäherinde öz hyzmat toparymyz we ätiýaçlyk şaý ammarymyz bar." },
+      { "title": "Öndüriji kepilligi", "text": "Her enjama, kompressor bilen bilelikde, [X] ýyl kepillik." },
+      { "title": "Eltip bermek we gurnamak", "text": "Uly sargytlary [sebit] boýunça eltip berýäris, gurnaýarys we işe giriziýäris." }
+    ]
+  },
+  "about": {
+    "eyebrow": "LORS barada",
+    "title": "[Ýurt] ýurdunda taslanyp öndürilýär.",
+    "text": "List metaldan we izolýasiýadan başlap, soňky temperatura barlagyna çenli LORS enjamlary öz önümçilik liniýalarymyzda öndürilýär. Her enjam zawoddan çykmazdan öň barlanýar.",
+    "years": "ýyl önümçilikde",
+    "units": "enjam ýylda",
+    "models": "model görnüşi",
+    "clients": "söwda müşderisi"
+  },
+  "quote": {
+    "title": "Baha soramak",
+    "text": "Size näme gerekdigini ýazyň, satuw bölümimiz bir iş gününiň dowamynda jogap berer.",
+    "name": "Adyňyz",
+    "company": "Kompaniýa",
+    "phone": "Telefon",
+    "email": "E-poçta",
+    "category": "Önüm görnüşi",
+    "anyCategory": "Entek bilemok",
+    "product": "Model",
+    "removeProduct": "Modeli aýyrmak",
+    "quantity": "Mukdary",
+    "message": "Hat",
+    "send": "Haýyşnamany ibermek",
+    "sending": "Iberilýär…",
+    "success": "Sag boluň! Satuw bölümimiz ýakyn wagtda siz bilen habarlaşar.",
+    "error": "Näsazlyk ýüze çykdy. Formany barlap, gaýtadan synanyşň.",
+    "tooMany": "Haýyşnamalar köp. Soňrak synanyşň ýa-da bize jaň ediň.",
+    "privacy": "Maglumatlaryňyzy diňe şu haýyşnama jogap bermek üçin ulanýarys.",
+    "required": "Bu meýdany dolduryň."
+  },
+  "products": {
+    "title": "Önümler",
+    "intro": "Söwda sowadyjy we doňduryjy witrinalary. Ähli häsiýetnamalary görmek üçin islendik modeli açyň.",
+    "catalogue": "Doly katalog (PDF)",
+    "all": "Ählisi",
+    "search": "Ady ýa-da modeli boýunça gözleg",
+    "count_one": "{{count}} önüm",
+    "count_other": "{{count}} önüm",
+    "empty": "Hiç zat tapylmady. Başga at ýa-da model kody bilen synanyşň.",
+    "loadMore": "Ýene görkezmek",
+    "customTitle": "Sanawda ýok ölçeg ýa-da toplum gerekmi?",
+    "customText": "Torlar we brendler üçin sargyt boýunça öndürýäris: uzynlyk, reňk, ýyşyklandyryş we brendleme.",
+    "customCta": "Satuw bölümi bilen habarlaşmak"
+  },
+  "product": {
+    "model": "Model",
+    "specs": "Häsiýetnamalar",
+    "properties_one": "{{count}} häsiýetnama",
+    "properties_other": "{{count}} häsiýetnama",
+    "temperature": "Temperatura aralygy",
+    "specSheet": "Tehniki maglumat",
+    "quote": "Baha soramak",
+    "custom": "Aýratyn toplum ýa-da brendleme gerekmi?",
+    "close": "Önüm maglumatyny ýapmak",
+    "gallery": "Önüm suratlary",
+    "photo": "Surat {{n}}",
+    "noPhoto": "Surat ýakyn wagtda goşular"
+  },
+  "footer": {
+    "tagline": "Bölek söwda we jemgyýetçilik iýmitlenişi üçin sowadyjy we doňduryjy witrinalar.",
+    "products": "Önümler",
+    "company": "Kompaniýa",
+    "contacts": "Habarlaşmak",
+    "rights": "Ähli hukuklar goralan."
+  },
+  "notFound": {
+    "title": "Sahypa tapylmady",
+    "text": "Gözleýän sahypaňyz ýok ýa-da başga ýere geçirildi.",
+    "back": "Baş sahypa"
+  }
+}

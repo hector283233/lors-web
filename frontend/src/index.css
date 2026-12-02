@@ -3,19 +3,32 @@
 @theme {
   --color-brand: #008dd2;        /* logo blue */
   --color-brand-dark: #0070a8;   /* buttons and links */
+  --color-brand-darker: #005a88; /* button hover */
+  --color-frost: #0b5e8e;        /* freezer badge */
   --color-ice: #eef6fc;          /* page background */
   --color-ice-panel: #e0eef8;    /* panels */
   --color-ink: #0b1b26;          /* main text, dark band */
   --color-muted: #475b69;        /* secondary text */
   --color-line: #d3e3ee;         /* borders */
   --color-line-strong: #a9c1d2;
+  --color-band-muted: #a3b4c0;   /* text on the dark band */
+  --color-band-line: #22333f;
+  --color-band-accent: #5fc0f0;
 
   --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Space Grotesk Variable", system-ui, sans-serif;
 }
 
 @layer base {
+  html {
+    scroll-padding-top: 96px; /* keeps section titles below the sticky header */
+  }
   body {
     @apply bg-ice text-ink font-sans antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
   }
 }

@@ -1,0 +1,148 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "branding": "Custom branding",
+    "about": "About",
+    "contact": "Contacts",
+    "quote": "Request a quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language"
+  },
+  "common": {
+    "loading": "Loading…",
+    "error": "Could not load data. Please try again.",
+    "retry": "Try again",
+    "allProducts": "All products",
+    "viewDetails": "View details"
+  },
+  "temp": {
+    "cooler": "Cooler",
+    "freezer": "Freezer"
+  },
+  "hero": {
+    "eyebrow": "Commercial refrigeration manufacturer",
+    "title": "Display refrigeration that keeps products cold and in sight.",
+    "text": "LORS manufactures glass-door coolers, multideck chillers and display freezers for supermarkets, convenience stores and beverage brands.",
+    "ctaProducts": "View products",
+    "ctaQuote": "Request a quote",
+    "range": "Coolers +2 … +10 °C · Freezers −18 … −24 °C",
+    "imageAlt": "LORS display coolers and freezers"
+  },
+  "lines": {
+    "title": "Product lines",
+    "browse": "Browse the catalogue",
+    "models_one": "{{count}} model",
+    "models_other": "{{count}} models"
+  },
+  "featured": {
+    "eyebrow": "Featured products",
+    "title": "Our most requested models"
+  },
+  "sectors": {
+    "eyebrow": "Who we build for",
+    "title": "Equipment for every point of sale",
+    "items": [
+      { "title": "Supermarkets", "text": "Multideck runs, island freezers and door coolers for full store layouts." },
+      { "title": "Convenience stores", "text": "Space-saving coolers and chest freezers for small sales floors." },
+      { "title": "Beverage & dairy brands", "text": "Branded coolers and freezers for placement with your retail partners." },
+      { "title": "Cafés & restaurants", "text": "Countertop and back-bar units for drinks, desserts and ready meals." }
+    ]
+  },
+  "branding": {
+    "eyebrow": "Custom branding",
+    "title": "Your brand on every unit.",
+    "text": "Beverage, dairy and ice cream brands order LORS units finished in their own colours, ready to place with retail partners.",
+    "items": [
+      "Illuminated header panel with your logo",
+      "Cabinet in any RAL colour",
+      "Door, side and base decals",
+      "Minimum order: [X] units"
+    ],
+    "cta": "Discuss a branded order",
+    "imageAlt": "Branded LORS cooler"
+  },
+  "why": {
+    "eyebrow": "Why LORS",
+    "title": "Built for hot sales floors and long working days",
+    "items": [
+      { "title": "Rated for high ambient heat", "text": "Units are designed to hold temperature in stores up to [+30 °C / 55% RH]." },
+      { "title": "Lower running costs", "text": "Efficient compressors, LED lighting and well-sealed doors keep energy bills down." },
+      { "title": "Clear glass, all day", "text": "Double and heated triple glazing prevent fogging so products stay visible." },
+      { "title": "Service and spare parts", "text": "Our own service team and parts stock in [City] keep downtime short." },
+      { "title": "Manufacturer warranty", "text": "[X]-year warranty on every unit, compressor included." },
+      { "title": "Delivery and installation", "text": "We deliver, install and commission large orders across [region]." }
+    ]
+  },
+  "about": {
+    "eyebrow": "About LORS",
+    "title": "Designed and manufactured in [Country].",
+    "text": "From sheet metal and insulation to final temperature testing, LORS units are built on our own production lines. Every unit is checked before it leaves the plant.",
+    "years": "years in production",
+    "units": "units per year",
+    "models": "models in the range",
+    "clients": "retail clients"
+  },
+  "quote": {
+    "title": "Request a quote",
+    "text": "Tell us what you need and our sales team will reply within one business day.",
+    "name": "Name",
+    "company": "Company",
+    "phone": "Phone",
+    "email": "Email",
+    "category": "Product line",
+    "anyCategory": "Not sure yet",
+    "product": "Product",
+    "removeProduct": "Remove product",
+    "quantity": "Quantity",
+    "message": "Message",
+    "send": "Send request",
+    "sending": "Sending…",
+    "success": "Thank you! Our sales team will contact you soon.",
+    "error": "Something went wrong. Please check the form and try again.",
+    "tooMany": "Too many requests. Please try again later or call us.",
+    "privacy": "We only use your details to answer this request.",
+    "required": "Please fill in this field."
+  },
+  "products": {
+    "title": "Products",
+    "intro": "Commercial display coolers and freezers. Open any model to see its full specifications.",
+    "catalogue": "Full catalogue (PDF)",
+    "all": "All",
+    "search": "Search by name or model",
+    "count_one": "{{count}} product",
+    "count_other": "{{count}} products",
+    "empty": "No products match your search. Try another name or model code.",
+    "loadMore": "Show more",
+    "customTitle": "Need a size or configuration that isn’t listed?",
+    "customText": "We build to order for chains and brands: lengths, colours, lighting and branding.",
+    "customCta": "Talk to sales"
+  },
+  "product": {
+    "model": "Model",
+    "specs": "Specifications",
+    "properties_one": "{{count}} property",
+    "properties_other": "{{count}} properties",
+    "temperature": "Temperature range",
+    "specSheet": "Spec sheet",
+    "quote": "Request a quote",
+    "custom": "Need a custom configuration or branding?",
+    "close": "Close product details",
+    "gallery": "Product photos",
+    "photo": "Photo {{n}}",
+    "noPhoto": "Photo coming soon"
+  },
+  "footer": {
+    "tagline": "Commercial display refrigerators and freezers for retail and food service.",
+    "products": "Products",
+    "company": "Company",
+    "contacts": "Contacts",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The page you are looking for doesn’t exist or has moved.",
+    "back": "Back to home"
+  }
+}

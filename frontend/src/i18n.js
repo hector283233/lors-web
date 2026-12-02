@@ -1,20 +1,28 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
+import en from "./locales/en.json";
+import ru from "./locales/ru.json";
+import tk from "./locales/tk.json";
 
-export const LANGUAGES = ["tk", "ru", "en"];
+export const LANGUAGES = [
+  { code: "tk", label: "TK" },
+  { code: "ru", label: "RU" },
+  { code: "en", label: "EN" },
+];
 
+const codes = LANGUAGES.map((lang) => lang.code);
 const saved = localStorage.getItem("lang");
 
 i18n.use(initReactI18next).init({
-  lng: LANGUAGES.includes(saved) ? saved : "en",
-  fallbackLng: "en",
-  supportedLngs: LANGUAGES,
-  interpolation: { escapeValue: false },
   resources: {
-    en: { translation: { products: "Products", loading: "Loading…", error: "Could not load data." } },
-    ru: { translation: { products: "Продукция", loading: "Загрузка…", error: "Не удалось загрузить данные." } },
-    tk: { translation: { products: "Önümler", loading: "Ýüklenýär…", error: "Maglumatlary ýükläp bolmady." } },
+    en: { translation: en },
+    ru: { translation: ru },
+    tk: { translation: tk },
   },
+  lng: codes.includes(saved) ? saved : "en",
+  fallbackLng: "en",
+  supportedLngs: codes,
+  interpolation: { escapeValue: false },
 });
 
 document.documentElement.lang = i18n.language;

@@ -1,9 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
-// import productsReducer from "./productsSlice";
-import productsReducer from "./productSlice";
+import catalogReducer from "./catalogSlice";
+import productReducer from "./productSlice";
+import siteReducer from "./siteSlice";
 
 export const store = configureStore({
   reducer: {
-    products: productsReducer,
+    catalog: catalogReducer,
+    product: productReducer,
+    site: siteReducer,
   },
-});a
+});
